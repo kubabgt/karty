@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Karty: pasjanse, makao i tysiąc</title>
+<meta name="description" content="Pięć gier karcianych w przeglądarce: Pasjans, Pająk, FreeCell, Makao i Tysiąc.">
+<meta property="og:title" content="Karty: pasjanse, makao i tysiąc">
+<meta property="og:description" content="Pięć gier karcianych w przeglądarce, z własną talią kart.">
+<meta property="og:image" content="https://kubabgt.github.io/karty/img/zrzut.jpg">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect x='14' y='4' width='72' height='92' rx='12' fill='%23fffdf6'/><path d='M50 78C30 60 22 50 22 38C22 28 29 23 36 23C43 23 48 27 50 33C52 27 57 23 64 23C71 23 78 28 78 38C78 50 70 60 50 78Z' fill='%23c4232b'/></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bree+Serif&family=Cabin:wght@400..700&display=swap">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<path id="pik" d="M50 4C56 22 95 40 95 64C95 78 84 85 74 85C65 85 58 80 54 73C55 84 59 91 66 97H34C41 91 45 84 46 73C42 80 35 85 26 85C16 85 5 78 5 64C5 40 44 22 50 4Z"/>
+<path id="kier" d="M50 95C20 64 5 47 5 29C5 13 16 5 28 5C39 5 47 12 50 21C53 12 61 5 72 5C84 5 95 13 95 29C95 47 80 64 50 95Z"/>
+<path id="trefl" d="M50 4A21 21 0 0 1 66 39A22 22 0 1 1 54 66C55 82 59 90 66 97H34C41 90 45 82 46 66A22 22 0 1 1 34 39A21 21 0 0 1 50 4Z"/>
+<path id="karo" d="M50 2C60 22 73 38 90 50C73 62 60 78 50 98C40 78 27 62 10 50C27 38 40 22 50 2Z"/>
+</defs></svg>
+<main id="menu">
+  <h1>Karty</h1>
+  <p class="lead">Trzy pasjanse na spokojny wieczór i dwie gry przeciw komputerowi.</p>
+  <nav id="games" aria-label="Gry"></nav>
+  <label class="chk"><input type="checkbox" id="four"> Każdy kolor kart w innej barwie</label>
+</main>
+<main id="table">
+  <header>
+    <a href="#" class="home">Karty</a><h1 id="name"></h1>
+    <div id="info"><span id="v-info"></span><span id="v-time"></span><span id="v-packs"></span><span id="v-deal"></span></div>
+    <div id="pick" role="group"></div>
+    <div class="tools"><span id="bar"></span><button id="rules">Zasady</button></div>
+  </header>
+  <div class="msg"><p id="say" role="status"></p></div>
+  <div id="board"></div>
+  <div id="actions"></div>
+</main>
+<dialog id="dialog"></dialog>
+<script type="module" src="js/app.js"></script>
+</body>
+</html>
